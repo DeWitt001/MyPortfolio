@@ -27,9 +27,13 @@ body.light {
 }
 html{
     scroll-behavior: smooth;
+    background-color: black;
+    overflow-x: hidden;
 }
 body{
     margin: 0;
+    overflow-x: hidden;
+    background-color: black;
     background-image: linear-gradient(var(--overlay), var(--overlay)), url(images/background0.jpg);
     background-repeat: no-repeat;
     background-position: center;
